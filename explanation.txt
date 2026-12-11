@@ -1,0 +1,2 @@
+The difference between include and requires is that include gives a warning when the file is missing but continues executing the program.On the other hand, requires
+causes a fatal error and stops the program when the file is missing.
